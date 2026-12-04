@@ -789,7 +789,7 @@
     "quartier": "maarif_extension",
     "titre": "Bd Bir Anzarane – Local commercial premium 111 m²",
     "description": "",
-    "prix": 40000,
+    "prix": 38000,
     "surface": 111,
     "image": "https://www.mubawab-media.com/ad/8/464/810F/h/WhatsApp_Image_2026-12-03_at_23.39.35_resultat_83868826.avif",
     "caracteristiques": [
@@ -1514,29 +1514,6 @@
     "salle_bain": "1"
   },
   {
-    "id": "8464060",
-    "ville": "Casablanca",
-    "quartier": "cfc",
-    "titre": "Location Rooftop pour Restaurant 645 m² au CFC",
-    "description": "",
-    "prix": 220000,
-    "surface": 645,
-    "image": "https://www.mubawab-media.com/ad/8/464/060F/h/1_83859470.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Garage",
-      "Ascenseur",
-      "Terrasse"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8464060/location-rooftop-pour-restaurant-645-m%C2%B2-au-cfc",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": true,
-    "restauration_interdite": false,
-    "salle_bain": "1"
-  },
-  {
     "id": "8375255",
     "ville": "Casablanca",
     "quartier": "cfc",
@@ -1544,7 +1521,7 @@
     "description": "",
     "prix": 25000,
     "surface": 150,
-    "image": null,
+    "image": "https://www.mubawab-media.com/ad/8/375/255F/h/photo_0_83585625.avif",
     "caracteristiques": [
       "2 salle(s) de bain",
       "Concierge",
@@ -1563,6 +1540,58 @@
     "restauration_mentionnee": true,
     "restauration_interdite": false,
     "salle_bain": "2"
+  },
+  {
+    "id": "8464060",
+    "ville": "Casablanca",
+    "quartier": "cfc",
+    "titre": "Location Rooftop pour Restaurant 645 m² au CFC",
+    "description": "",
+    "prix": 220000,
+    "surface": 645,
+    "image": "https://www.mubawab-media.com/ad/8/464/060F/h/5_83859744.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Garage",
+      "Ascenseur",
+      "Terrasse"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8464060/location-rooftop-pour-restaurant-645-m%C2%B2-au-cfc",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": true,
+    "restauration_interdite": false,
+    "salle_bain": "1"
+  },
+  {
+    "id": "8327780",
+    "ville": "Casablanca",
+    "quartier": "cfc",
+    "titre": "En Location: Magnifique Locaux commerciaux de 60 à 540 m à C...",
+    "description": "",
+    "prix": null,
+    "surface": 60,
+    "image": null,
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Garage",
+      "Ascenseur",
+      "Concierge",
+      "Chambre rangement",
+      "Climatisation",
+      "Chauffage central",
+      "Sécurité",
+      "Double vitrage",
+      "Porte blindée"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8327780/en-location-magnifique-locaux-commerciaux-de-60-%C3%A0-540-m-%C3%A0-casa-finance-city-cfc-casablanca",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "salle_bain": "1"
   },
   {
     "id": "8288904",
@@ -1664,35 +1693,6 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "salle_bain": "2"
-  },
-  {
-    "id": "8327780",
-    "ville": "Casablanca",
-    "quartier": "cfc",
-    "titre": "En Location: Magnifique Locaux commerciaux de 60 à 540 m à C...",
-    "description": "",
-    "prix": null,
-    "surface": 60,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Garage",
-      "Ascenseur",
-      "Concierge",
-      "Chambre rangement",
-      "Climatisation",
-      "Chauffage central",
-      "Sécurité",
-      "Double vitrage",
-      "Porte blindée"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8327780/en-location-magnifique-locaux-commerciaux-de-60-%C3%A0-540-m-%C3%A0-casa-finance-city-cfc-casablanca",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "salle_bain": "1"
   },
   {
     "id": "7750677",
@@ -2533,7 +2533,7 @@
     "ville": "Casablanca",
     "quartier": "bourgogne_est",
     "titre": "Local commercial 265 m² + mezzanine, Bourgogne est",
-    "description": "Bourgogne est, local commercial à usage professionnel offre une surface totale de 265 m², répartie sur un rez-de-chaussée de 180 m² et une mezzanine de 85 m². Idéal pour activité commerciale, showroom, atelier... (PAS de restauration). Passage important. Caractéristiques : • RDC de 180 m² • Mezzanine de 85 m² • Hauteur sous plafond exceptionnelle de 6,5 m • 2 grands rideaux métalliques (façade) • Livré en état brut, à aménager selon votre activi...",
+    "description": "Bourgogne est, local commercial à usage professionnel offre une surface totale de 265 m², répartie sur un rez-de-chaussée de 180 m² et une mezzanine de 85 m². Idéal pour activité commerciale, showroom, atelier... (PAS de restauration). Passage important. Caractéristiques : • RDC de 180 m² • Mezzanine de 85 m² • Hauteur sous plafond exceptionnelle de 6,5 m • 2 grands rideaux métalliques (façade) • Livré en état brut, à aménager selon votre...",
     "prix": 30000,
     "surface": 265,
     "image": "https://www.mubawab-media.com/ad/8/464/005F/h/WhatsApp_Image_2026-12-02_at_22.28.33__2__resultat_83858671.avif",
