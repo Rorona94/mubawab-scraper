@@ -1514,6 +1514,29 @@
     "salle_bain": "1"
   },
   {
+    "id": "8464060",
+    "ville": "Casablanca",
+    "quartier": "cfc",
+    "titre": "Location Rooftop pour Restaurant 645 m² au CFC",
+    "description": "",
+    "prix": 220000,
+    "surface": 645,
+    "image": "https://www.mubawab-media.com/ad/8/464/060F/h/1_83859470.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Garage",
+      "Ascenseur",
+      "Terrasse"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8464060/location-rooftop-pour-restaurant-645-m%C2%B2-au-cfc",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": true,
+    "restauration_interdite": false,
+    "salle_bain": "1"
+  },
+  {
     "id": "8375255",
     "ville": "Casablanca",
     "quartier": "cfc",
@@ -1521,7 +1544,7 @@
     "description": "",
     "prix": 25000,
     "surface": 150,
-    "image": "https://www.mubawab-media.com/ad/8/375/255F/h/photo_0_83585625.avif",
+    "image": null,
     "caracteristiques": [
       "2 salle(s) de bain",
       "Concierge",
@@ -1540,29 +1563,6 @@
     "restauration_mentionnee": true,
     "restauration_interdite": false,
     "salle_bain": "2"
-  },
-  {
-    "id": "8464060",
-    "ville": "Casablanca",
-    "quartier": "cfc",
-    "titre": "Location Rooftop pour Restaurant 645 m² au CFC",
-    "description": "",
-    "prix": 220000,
-    "surface": 645,
-    "image": "https://www.mubawab-media.com/ad/8/464/060F/h/5_83859744.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Garage",
-      "Ascenseur",
-      "Terrasse"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8464060/location-rooftop-pour-restaurant-645-m%C2%B2-au-cfc",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": true,
-    "restauration_interdite": false,
-    "salle_bain": "1"
   },
   {
     "id": "8327780",
@@ -2270,31 +2270,6 @@
     "salle_bain": "1"
   },
   {
-    "id": "8315433",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_ouest",
-    "titre": "Magasin Premium à BD Tan Tan",
-    "description": "",
-    "prix": 60000,
-    "surface": 141,
-    "image": "https://www.mubawab-media.com/ad/8/315/433F/h/WhatsApp%20Image%202026-03-11%20at%2010.49.28_82094682.avif",
-    "caracteristiques": [
-      "2 salle(s) de bain",
-      "Chambre rangement",
-      "Climatisation",
-      "Chauffage central",
-      "Sécurité"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8315433/magasin-premium-%C3%A0-bd-tan-tan",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Magasin",
-    "salle_bain": "2"
-  },
-  {
     "id": "8373179",
     "ville": "Casablanca",
     "quartier": "bourgogne_ouest",
@@ -2526,6 +2501,26 @@
     "restauration_mentionnee": false,
     "restauration_interdite": false,
     "type_bien": "Local commercial",
+    "salle_bain": "1"
+  },
+  {
+    "id": "7351092",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_ouest",
+    "titre": "Restaurant aménagé et équipé de 314 m2 quartier bourgogne a...",
+    "description": "Capital Foncier vous propose un superbe restaurant en plein quartier bourgogne , d'une superficie de 214 m2 au rdc + 100 m2 de mezzanine . Local déjà aménagé avec de belles prestations ,. Idéal pour tout type d'activité de restauration . Excellent rapport qualité / prix. Loyer 40 000 dh . Pour + infos contacter Mr Driss au 06 02 97 77 80. Capital Foncier vous propose un superbe restaurant en plein quartier bourgogne , d'une superficie de 21...",
+    "prix": 40000,
+    "surface": 314,
+    "image": "https://www.mubawab-media.com/ad/7/351/092F/h/restaurant-amenage-et-equipe-de-314-m2-quartier-bourgogne-a-la-location-d816da8de8dc66d72d2943512e13b661-s_75077758.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/7351092/restaurant-am%C3%A9nag%C3%A9-et-%C3%A9quip%C3%A9-de-314-m2-quartier-bourgogne-a-la-location",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": true,
+    "restauration_interdite": false,
     "salle_bain": "1"
   },
   {
