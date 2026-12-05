@@ -79,6 +79,29 @@
     "salle_bain": "2"
   },
   {
+    "id": "8461746",
+    "ville": "Casablanca",
+    "quartier": "gauthier",
+    "titre": "Local commercial bien equipé",
+    "description": "",
+    "prix": 1400,
+    "surface": 24,
+    "image": null,
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Climatisation",
+      "Sécurité"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8461746/local-commercial-bien-equip%C3%A9",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "1"
+  },
+  {
     "id": "7235558",
     "ville": "Casablanca",
     "quartier": "gauthier",
@@ -104,29 +127,6 @@
     "annee": "5 ans",
     "type_sol": "Carrelage",
     "salle_bain": "2"
-  },
-  {
-    "id": "8461746",
-    "ville": "Casablanca",
-    "quartier": "gauthier",
-    "titre": "Local commercial bien equipé",
-    "description": "",
-    "prix": 1400,
-    "surface": 24,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Climatisation",
-      "Sécurité"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8461746/local-commercial-bien-equip%C3%A9",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "1"
   },
   {
     "id": "8440646",
@@ -1903,6 +1903,31 @@
     "salle_bain": "1"
   },
   {
+    "id": "8289714",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_ouest",
+    "titre": "Local Commercial à Louer Bd de la Corniche",
+    "description": "",
+    "prix": 21000,
+    "surface": 39,
+    "image": "https://www.mubawab-media.com/ad/8/289/714F/h/WhatsApp%20Image%202026-01-21%20at%2016.44.03_81819098.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Garage",
+      "Ascenseur",
+      "Concierge",
+      "Sécurité"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8289714/local-commercial-%C3%A0-louer-bd-de-la-corniche",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "1"
+  },
+  {
     "id": "8437618",
     "ville": "Casablanca",
     "quartier": "bourgogne_ouest",
@@ -1934,37 +1959,12 @@
     "description": "",
     "prix": 16500,
     "surface": 121,
-    "image": "https://www.mubawab-media.com/ad/8/459/808F/h/photo-06_83801969.avif",
+    "image": "https://www.mubawab-media.com/ad/8/459/808F/h/photo-01_83801964.avif",
     "caracteristiques": [
       "1 salle(s) de bain",
       "Garage"
     ],
     "lien": "https://www.mubawab.ma/fr/a/8459808/local-commercial-121-m%C2%B2-%C3%A0-louer-%E2%80%93-bourgogne",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8289714",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_ouest",
-    "titre": "Local Commercial à Louer Bd de la Corniche",
-    "description": "",
-    "prix": 21000,
-    "surface": 39,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Garage",
-      "Ascenseur",
-      "Concierge",
-      "Sécurité"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8289714/local-commercial-%C3%A0-louer-bd-de-la-corniche",
     "gaine_extraction": false,
     "extraction_interdite": false,
     "extraction_status": "inconnue",
@@ -2726,33 +2726,6 @@
     "salle_bain": "1"
   },
   {
-    "id": "7235558",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_est",
-    "titre": "Restaurant Snack en gérance belle situation",
-    "description": "",
-    "prix": 50000,
-    "surface": 201,
-    "image": null,
-    "caracteristiques": [
-      "2 salle(s) de bain",
-      "Concierge",
-      "Climatisation",
-      "Sécurité",
-      "Cuisine équipée"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/7235558/restaurant-snack-en-g%C3%A9rance-belle-situation",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": true,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "annee": "5 ans",
-    "type_sol": "Carrelage",
-    "salle_bain": "2"
-  },
-  {
     "id": "8461746",
     "ville": "Casablanca",
     "quartier": "bourgogne_est",
@@ -2799,33 +2772,6 @@
     "salle_bain": "1"
   },
   {
-    "id": "8440646",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_est",
-    "titre": "Local commercial en location à Gauthier. Surface totale 750...",
-    "description": "",
-    "prix": 45000,
-    "surface": 750,
-    "image": "https://www.mubawab-media.com/ad/8/440/646F/h/photo_0_83585159.avif",
-    "caracteristiques": [
-      "2 salle(s) de bain",
-      "Garage",
-      "Concierge",
-      "Chambre rangement",
-      "Climatisation",
-      "Sécurité",
-      "Porte blindée"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8440646/local-commercial-en-location-%C3%A0-gauthier-surface-totale-750-m%C2%B2-porte-blind%C3%A9e-s%C3%A9curit%C3%A9",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "2"
-  },
-  {
     "id": "8333628",
     "ville": "Casablanca",
     "quartier": "bourgogne_est",
@@ -2870,6 +2816,60 @@
     "annee": "30 ans",
     "type_sol": "Carrelage",
     "salle_bain": "1"
+  },
+  {
+    "id": "7235558",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_est",
+    "titre": "Restaurant Snack en gérance belle situation",
+    "description": "",
+    "prix": 50000,
+    "surface": 201,
+    "image": null,
+    "caracteristiques": [
+      "2 salle(s) de bain",
+      "Concierge",
+      "Climatisation",
+      "Sécurité",
+      "Cuisine équipée"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/7235558/restaurant-snack-en-g%C3%A9rance-belle-situation",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": true,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "annee": "5 ans",
+    "type_sol": "Carrelage",
+    "salle_bain": "2"
+  },
+  {
+    "id": "8440646",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_est",
+    "titre": "Local commercial en location à Gauthier. Surface totale 750...",
+    "description": "",
+    "prix": 45000,
+    "surface": 750,
+    "image": "https://www.mubawab-media.com/ad/8/440/646F/h/photo_0_83585159.avif",
+    "caracteristiques": [
+      "2 salle(s) de bain",
+      "Garage",
+      "Concierge",
+      "Chambre rangement",
+      "Climatisation",
+      "Sécurité",
+      "Porte blindée"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8440646/local-commercial-en-location-%C3%A0-gauthier-surface-totale-750-m%C2%B2-porte-blind%C3%A9e-s%C3%A9curit%C3%A9",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "2"
   },
   {
     "id": "8460396",
