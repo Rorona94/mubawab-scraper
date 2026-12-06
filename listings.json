@@ -102,33 +102,6 @@
     "salle_bain": "1"
   },
   {
-    "id": "7235558",
-    "ville": "Casablanca",
-    "quartier": "gauthier",
-    "titre": "Restaurant Snack en gérance belle situation",
-    "description": "",
-    "prix": 50000,
-    "surface": 201,
-    "image": null,
-    "caracteristiques": [
-      "2 salle(s) de bain",
-      "Concierge",
-      "Climatisation",
-      "Sécurité",
-      "Cuisine équipée"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/7235558/restaurant-snack-en-g%C3%A9rance-belle-situation",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": true,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "annee": "5 ans",
-    "type_sol": "Carrelage",
-    "salle_bain": "2"
-  },
-  {
     "id": "8440646",
     "ville": "Casablanca",
     "quartier": "gauthier",
@@ -153,6 +126,33 @@
     "restauration_mentionnee": false,
     "restauration_interdite": false,
     "type_bien": "Local commercial",
+    "salle_bain": "2"
+  },
+  {
+    "id": "7235558",
+    "ville": "Casablanca",
+    "quartier": "gauthier",
+    "titre": "Restaurant Snack en gérance belle situation",
+    "description": "",
+    "prix": 50000,
+    "surface": 201,
+    "image": null,
+    "caracteristiques": [
+      "2 salle(s) de bain",
+      "Concierge",
+      "Climatisation",
+      "Sécurité",
+      "Cuisine équipée"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/7235558/restaurant-snack-en-g%C3%A9rance-belle-situation",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": true,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "annee": "5 ans",
+    "type_sol": "Carrelage",
     "salle_bain": "2"
   },
   {
@@ -2772,28 +2772,31 @@
     "salle_bain": "1"
   },
   {
-    "id": "8457529",
+    "id": "8440646",
     "ville": "Casablanca",
     "quartier": "bourgogne_est",
-    "titre": "Magasin bien aménagé à louer",
+    "titre": "Local commercial en location à Gauthier. Surface totale 750...",
     "description": "",
-    "prix": 16000,
-    "surface": 137,
-    "image": "https://www.mubawab-media.com/ad/8/457/529F/h/photo_10_83775908.avif",
+    "prix": 45000,
+    "surface": 750,
+    "image": "https://www.mubawab-media.com/ad/8/440/646F/h/photo_0_83585159.avif",
     "caracteristiques": [
-      "1 salle(s) de bain",
+      "2 salle(s) de bain",
+      "Garage",
+      "Concierge",
+      "Chambre rangement",
       "Climatisation",
       "Sécurité",
       "Porte blindée"
     ],
-    "lien": "https://www.mubawab.ma/fr/a/8457529/magasin-bien-am%C3%A9nag%C3%A9-%C3%A0-louer",
+    "lien": "https://www.mubawab.ma/fr/a/8440646/local-commercial-en-location-%C3%A0-gauthier-surface-totale-750-m%C2%B2-porte-blind%C3%A9e-s%C3%A9curit%C3%A9",
     "gaine_extraction": false,
     "extraction_interdite": false,
     "extraction_status": "inconnue",
     "restauration_mentionnee": false,
     "restauration_interdite": false,
-    "type_bien": "Magasin",
-    "salle_bain": "1"
+    "type_bien": "Local commercial",
+    "salle_bain": "2"
   },
   {
     "id": "8333628",
@@ -2816,6 +2819,30 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "salle_bain": "2"
+  },
+  {
+    "id": "8457529",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_est",
+    "titre": "Magasin bien aménagé à louer",
+    "description": "",
+    "prix": 16000,
+    "surface": 137,
+    "image": "https://www.mubawab-media.com/ad/8/457/529F/h/photo_10_83775908.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Climatisation",
+      "Sécurité",
+      "Porte blindée"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8457529/magasin-bien-am%C3%A9nag%C3%A9-%C3%A0-louer",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Magasin",
+    "salle_bain": "1"
   },
   {
     "id": "8442784",
@@ -2866,33 +2893,6 @@
     "type_bien": "Local commercial",
     "annee": "5 ans",
     "type_sol": "Carrelage",
-    "salle_bain": "2"
-  },
-  {
-    "id": "8440646",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_est",
-    "titre": "Local commercial en location à Gauthier. Surface totale 750...",
-    "description": "",
-    "prix": 45000,
-    "surface": 750,
-    "image": "https://www.mubawab-media.com/ad/8/440/646F/h/photo_0_83585159.avif",
-    "caracteristiques": [
-      "2 salle(s) de bain",
-      "Garage",
-      "Concierge",
-      "Chambre rangement",
-      "Climatisation",
-      "Sécurité",
-      "Porte blindée"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8440646/local-commercial-en-location-%C3%A0-gauthier-surface-totale-750-m%C2%B2-porte-blind%C3%A9e-s%C3%A9curit%C3%A9",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
     "salle_bain": "2"
   },
   {
