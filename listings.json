@@ -828,6 +828,136 @@
     "salle_bain": "1"
   },
   {
+    "id": "8470650",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "Local commercial de 116 m² avec mezzanine Gauthier",
+    "description": "Local commercial de 116 m² avec mezzanine et gaine – Gauthier Implantez votre activité au cœur de Gauthier, l'un des quartiers les plus recherchés de Casablanca ! The Agency vous propose à la vente ou à la location un local commercial de 116 m², bénéficiant d'une belle hauteur sous plafond et d'un fort potentiel d'aménagement. Le local se compose de : - 82 m² au rez-de-chaussée - 34 m² en mezzanine - 4,50 mètres linéaires de façade - Une b...",
+    "prix": 30000,
+    "surface": 116,
+    "image": null,
+    "caracteristiques": [
+      "1 salle(s) de bain"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8470650/local-commercial-de-116-m%C2%B2-avec-mezzanine-gauthier",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "etage": "Rez-de-chaussée",
+    "salle_bain": "1"
+  },
+  {
+    "id": "8351849",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "Magasin à louer sur Maârif",
+    "description": "",
+    "prix": 30000,
+    "surface": 66,
+    "image": null,
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Chambre rangement"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8351849/magasin-%C3%A0-louer-sur-ma%C3%A2rif",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Magasin",
+    "salle_bain": "1"
+  },
+  {
+    "id": "8365390",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "Magasin à louer – Boulevard Zerktouni",
+    "description": "",
+    "prix": 43000,
+    "surface": 250,
+    "image": "https://www.mubawab-media.com/ad/8/365/390F/h/1ae95f78-fc3c-49ea-bc93-bad9967dbfb0_82671013.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Chambre rangement"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8365390/magasin-%C3%A0-louer-%E2%80%93-boulevard-zerktouni",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Magasin",
+    "etage": "Rez-de-chaussée",
+    "salle_bain": "1"
+  },
+  {
+    "id": "8373460",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "Local commercial aménagé à louer – Maârif",
+    "description": "Serraj immobilier Vous propose:À louer, local commercial entièrement aménagé, bénéficiant d'un emplacement stratégique au Triangle d'Or – Maârif. Caractéristiques : Superficie totale : 154 m² Réparti sur 2 niveaux entièrement exploitables Aménagement réalisé avec des matériaux haut de gamme, en excellent état Local exploité dans le secteur du prêt-à-porter depuis plus de 20 ans Emplacement premium, idéal pour une enseigne de prêt-à-porter, un...",
+    "prix": 40000,
+    "surface": 154,
+    "image": "https://www.mubawab-media.com/ad/8/373/460F/h/0eb2d6ec-b9f9-49ad-a6bb-da454bd9794c_82757991.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8373460/local-commercial-am%C3%A9nag%C3%A9-%C3%A0-louer-%E2%80%93-ma%C3%A2rif",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "annee": "20 ans",
+    "salle_bain": "1"
+  },
+  {
+    "id": "8437479",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "À louer – magasin commercial premium au maârif",
+    "description": "",
+    "prix": 50000,
+    "surface": 276,
+    "image": "https://www.mubawab-media.com/ad/8/437/479F/h/38c68dd4-074b-41e5-9e4d-5fbadc200f32_83548321.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Chambre rangement"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8437479/%C3%A0-louer-%E2%80%93-magasin-commercial-premium-au-ma%C3%A2rif",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Magasin",
+    "etage": "Rez-de-chaussée",
+    "salle_bain": "1"
+  },
+  {
+    "id": "8094371",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "Location Local à maarif",
+    "description": "Je mets à la location un dépôt spacieux de 125 m² situé au Maarif . Ce local est parfaitement adapté pour stocker des produits destinés à la vente ou à la distribution grâce à son emplacement stratégique. N’attendez plus, contactez-moi au plus vite, pour visiter ce dépôt ou pour en savoir plus. Issam SOUAIDI",
+    "prix": 15000,
+    "surface": 125,
+    "image": "https://www.mubawab-media.com/ad/8/094/371F/h/590468a3ea153e78524a_79792560.avif",
+    "caracteristiques": [],
+    "lien": "https://www.mubawab.ma/fr/a/8094371/location-local-%C3%A0-maarif",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Dépôt"
+  },
+  {
     "id": "8460076",
     "ville": "Casablanca",
     "quartier": "maarif",
@@ -1017,96 +1147,6 @@
     "salle_bain": "1"
   },
   {
-    "id": "8437479",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "À louer – magasin commercial premium au maârif",
-    "description": "",
-    "prix": 50000,
-    "surface": 276,
-    "image": "https://www.mubawab-media.com/ad/8/437/479F/h/38c68dd4-074b-41e5-9e4d-5fbadc200f32_83548321.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Chambre rangement"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8437479/%C3%A0-louer-%E2%80%93-magasin-commercial-premium-au-ma%C3%A2rif",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Magasin",
-    "etage": "Rez-de-chaussée",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8373460",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "Local commercial aménagé à louer – Maârif",
-    "description": "Serraj immobilier Vous propose:À louer, local commercial entièrement aménagé, bénéficiant d'un emplacement stratégique au Triangle d'Or – Maârif. Caractéristiques : Superficie totale : 154 m² Réparti sur 2 niveaux entièrement exploitables Aménagement réalisé avec des matériaux haut de gamme, en excellent état Local exploité dans le secteur du prêt-à-porter depuis plus de 20 ans Emplacement premium, idéal pour une enseigne de prêt-à-porter, un...",
-    "prix": 40000,
-    "surface": 154,
-    "image": "https://www.mubawab-media.com/ad/8/373/460F/h/0eb2d6ec-b9f9-49ad-a6bb-da454bd9794c_82757991.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8373460/local-commercial-am%C3%A9nag%C3%A9-%C3%A0-louer-%E2%80%93-ma%C3%A2rif",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "annee": "20 ans",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8365390",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "Magasin à louer – Boulevard Zerktouni",
-    "description": "",
-    "prix": 43000,
-    "surface": 250,
-    "image": "https://www.mubawab-media.com/ad/8/365/390F/h/1ae95f78-fc3c-49ea-bc93-bad9967dbfb0_82671013.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Chambre rangement"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8365390/magasin-%C3%A0-louer-%E2%80%93-boulevard-zerktouni",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Magasin",
-    "etage": "Rez-de-chaussée",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8351849",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "Magasin à louer sur Maârif",
-    "description": "",
-    "prix": 30000,
-    "surface": 66,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Chambre rangement"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8351849/magasin-%C3%A0-louer-sur-ma%C3%A2rif",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Magasin",
-    "salle_bain": "1"
-  },
-  {
     "id": "8159836",
     "ville": "Casablanca",
     "quartier": "maarif",
@@ -1233,24 +1273,6 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "salle_bain": "1"
-  },
-  {
-    "id": "8094371",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "Location Local à maarif",
-    "description": "Je mets à la location un dépôt spacieux de 125 m² situé au Maarif . Ce local est parfaitement adapté pour stocker des produits destinés à la vente ou à la distribution grâce à son emplacement stratégique. N’attendez plus, contactez-moi au plus vite, pour visiter ce dépôt ou pour en savoir plus. Issam SOUAIDI",
-    "prix": 15000,
-    "surface": 125,
-    "image": "https://www.mubawab-media.com/ad/8/094/371F/h/590468a3ea153e78524a_79792560.avif",
-    "caracteristiques": [],
-    "lien": "https://www.mubawab.ma/fr/a/8094371/location-local-%C3%A0-maarif",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Dépôt"
   },
   {
     "id": "8309546",
@@ -1453,28 +1475,6 @@
       "Sécurité"
     ],
     "lien": "https://www.mubawab.ma/fr/a/8450838/local-am%C3%A9nag%C3%A9-%C3%A0-maarif-140m2",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Magasin",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8367191",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "Magasin commercial de 59 m² à louer",
-    "description": "",
-    "prix": 13000,
-    "surface": 59,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Chambre rangement"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8367191/magasin-commercial-de-59-m%C2%B2-%C3%A0-louer",
     "gaine_extraction": false,
     "extraction_interdite": false,
     "extraction_status": "inconnue",
@@ -2579,6 +2579,28 @@
     "type_bien": "Local commercial"
   },
   {
+    "id": "8459808",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_ouest",
+    "titre": "Local commercial 121 m² à louer – Bourgogne",
+    "description": "",
+    "prix": 16500,
+    "surface": 121,
+    "image": "https://www.mubawab-media.com/ad/8/459/808F/h/photo-06_83801969.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Garage"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8459808/local-commercial-121-m%C2%B2-%C3%A0-louer-%E2%80%93-bourgogne",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "1"
+  },
+  {
     "id": "8437618",
     "ville": "Casablanca",
     "quartier": "bourgogne_ouest",
@@ -2610,7 +2632,7 @@
     "description": "Local commercial de 400 m² * 250 m² de surface principale 150 m² de mezzanine * Belle hauteur sous plafond de 5,20 m * Potentiel d’exploitation supplémentaire en mezzanine * Disponibilité immédiate Location : 45 000 DH/mois (2 mois de franchise pour travaux) Vente : 7 200 000 DH",
     "prix": 45000,
     "surface": 400,
-    "image": "https://www.mubawab-media.com/ad/8/359/441F/h/WhatsApp%20Image%202026-06-04%20at%2014.49.11_82567020.avif",
+    "image": null,
     "caracteristiques": [
       "1 salle(s) de bain"
     ],
@@ -2668,28 +2690,6 @@
       "Porte blindée"
     ],
     "lien": "https://www.mubawab.ma/fr/a/7843464/excellente-situation-local-commercial-am%C3%A9nag%C3%A9-et-bien-situ%C3%A9-en-location-bourgogne-ouest-120-m%C2%B2",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8459808",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_ouest",
-    "titre": "Local commercial 121 m² à louer – Bourgogne",
-    "description": "",
-    "prix": 16500,
-    "surface": 121,
-    "image": "https://www.mubawab-media.com/ad/8/459/808F/h/photo-01_83801964.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Garage"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8459808/local-commercial-121-m%C2%B2-%C3%A0-louer-%E2%80%93-bourgogne",
     "gaine_extraction": false,
     "extraction_interdite": false,
     "extraction_status": "inconnue",
@@ -3229,25 +3229,27 @@
     "salle_bain": "1"
   },
   {
-    "id": "8464005",
+    "id": "8446822",
     "ville": "Casablanca",
     "quartier": "bourgogne_est",
-    "titre": "Local commercial 265 m² + mezzanine, Bourgogne est",
-    "description": "Bourgogne est, local commercial à usage professionnel offre une surface totale de 265 m², répartie sur un rez-de-chaussée de 180 m² et une mezzanine de 85 m². Idéal pour activité commerciale, showroom, atelier... (PAS de restauration). Passage important. Caractéristiques : • RDC de 180 m² • Mezzanine de 85 m² • Hauteur sous plafond exceptionnelle de 6,5 m • 2 grands rideaux métalliques (façade) • Livré en état brut, à aménager selon votre...",
-    "prix": 30000,
-    "surface": 265,
-    "image": "https://www.mubawab-media.com/ad/8/464/005F/h/WhatsApp_Image_2026-12-02_at_22.28.33__2__resultat_83858671.avif",
+    "titre": "Crèche à louer sur bourgogne",
+    "description": "",
+    "prix": 44000,
+    "surface": 450,
+    "image": "https://www.mubawab-media.com/ad/8/446/822F/h/030bc8b3-45f2-4ce4-86c7-b9d675cbd83a_83655909.avif",
     "caracteristiques": [
-      "1 salle(s) de bain"
+      "1 salle(s) de bain",
+      "Garage",
+      "Chambre rangement",
+      "Sécurité",
+      "Jardin"
     ],
-    "lien": "https://www.mubawab.ma/fr/a/8464005/local-commercial-265-m%C2%B2-mezzanine-bourgogne-est",
+    "lien": "https://www.mubawab.ma/fr/a/8446822/cr%C3%A8che-%C3%A0-louer-sur-bourgogne",
     "gaine_extraction": false,
     "extraction_interdite": false,
     "extraction_status": "inconnue",
     "restauration_mentionnee": false,
-    "restauration_interdite": true,
-    "type_bien": "Local commercial",
-    "etage": "Rez-de-chaussée",
+    "restauration_interdite": false,
     "salle_bain": "1"
   },
   {
@@ -3272,27 +3274,25 @@
     "salle_bain": "1"
   },
   {
-    "id": "8446822",
+    "id": "8464005",
     "ville": "Casablanca",
     "quartier": "bourgogne_est",
-    "titre": "Crèche à louer sur bourgogne",
-    "description": "",
-    "prix": 44000,
-    "surface": 450,
-    "image": null,
+    "titre": "Local commercial 265 m² + mezzanine, Bourgogne est",
+    "description": "Bourgogne est, local commercial à usage professionnel offre une surface totale de 265 m², répartie sur un rez-de-chaussée de 180 m² et une mezzanine de 85 m². Idéal pour activité commerciale, showroom, atelier... (PAS de restauration). Passage important. Caractéristiques : • RDC de 180 m² • Mezzanine de 85 m² • Hauteur sous plafond exceptionnelle de 6,5 m • 2 grands rideaux métalliques (façade) • Livré en état brut, à aménager selon votre...",
+    "prix": 30000,
+    "surface": 265,
+    "image": "https://www.mubawab-media.com/ad/8/464/005F/h/WhatsApp_Image_2026-12-02_at_22.28.33__3__resultat_83858665.avif",
     "caracteristiques": [
-      "1 salle(s) de bain",
-      "Garage",
-      "Chambre rangement",
-      "Sécurité",
-      "Jardin"
+      "1 salle(s) de bain"
     ],
-    "lien": "https://www.mubawab.ma/fr/a/8446822/cr%C3%A8che-%C3%A0-louer-sur-bourgogne",
+    "lien": "https://www.mubawab.ma/fr/a/8464005/local-commercial-265-m%C2%B2-mezzanine-bourgogne-est",
     "gaine_extraction": false,
     "extraction_interdite": false,
     "extraction_status": "inconnue",
     "restauration_mentionnee": false,
-    "restauration_interdite": false,
+    "restauration_interdite": true,
+    "type_bien": "Local commercial",
+    "etage": "Rez-de-chaussée",
     "salle_bain": "1"
   },
   {
@@ -3408,6 +3408,70 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "salle_bain": "1"
+  },
+  {
+    "id": "8350292",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_est",
+    "titre": "À louer – Local commercial à Ziraoui",
+    "description": "",
+    "prix": 35000,
+    "surface": 130,
+    "image": null,
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Chambre rangement"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8350292/%C3%A0-louer-%E2%80%93-local-commercial-%C3%A0-ziraoui",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "1"
+  },
+  {
+    "id": "8366996",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_est",
+    "titre": "Local Commercial à Louer – Centre Ville",
+    "description": "Serraj immobilier Vous propose: Opportunité exceptionnelle pour un projet de café ou restaurant dans un emplacement très recherché au cœur de Casablanca. Caractéristiques du local : Superficie : 160 m² 2 rideaux offrant une excellente visibilité Situé sur le grand boulevard Bordeaux Idéal pour café, restaurant ou concept de restauration Espace offrant un fort potentiel d’aménagement Pour plus d’informations ou pour organiser une visite...",
+    "prix": 25000,
+    "surface": 160,
+    "image": "https://www.mubawab-media.com/ad/8/366/996F/h/00f25c92-6570-4638-8547-5931f858bcaf_82689195.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8366996/local-commercial-%C3%A0-louer-%E2%80%93-centre-ville",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": true,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "1"
+  },
+  {
+    "id": "8430193",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_est",
+    "titre": "Location Local à sidi belyout",
+    "description": "",
+    "prix": 28000,
+    "surface": 201,
+    "image": "https://www.mubawab-media.com/ad/8/430/193F/h/0a618e26a8642ecd79a1_83382935.avif",
+    "caracteristiques": [
+      "Garage",
+      "Terrasse"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8430193/location-local-%C3%A0-sidi-belyout",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial"
   },
   {
     "id": "8456239",
@@ -3622,49 +3686,6 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "salle_bain": "2"
-  },
-  {
-    "id": "8366996",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_est",
-    "titre": "Local Commercial à Louer – Centre Ville",
-    "description": "Serraj immobilier Vous propose: Opportunité exceptionnelle pour un projet de café ou restaurant dans un emplacement très recherché au cœur de Casablanca. Caractéristiques du local : Superficie : 160 m² 2 rideaux offrant une excellente visibilité Situé sur le grand boulevard Bordeaux Idéal pour café, restaurant ou concept de restauration Espace offrant un fort potentiel d’aménagement Pour plus d’informations ou pour organiser une visite...",
-    "prix": 25000,
-    "surface": 160,
-    "image": "https://www.mubawab-media.com/ad/8/366/996F/h/00f25c92-6570-4638-8547-5931f858bcaf_82689195.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8366996/local-commercial-%C3%A0-louer-%E2%80%93-centre-ville",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": true,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8350292",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_est",
-    "titre": "À louer – Local commercial à Ziraoui",
-    "description": "",
-    "prix": 35000,
-    "surface": 130,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Chambre rangement"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8350292/%C3%A0-louer-%E2%80%93-local-commercial-%C3%A0-ziraoui",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "1"
   },
   {
     "id": "8457870",
@@ -3922,27 +3943,6 @@
     "restauration_interdite": false,
     "type_bien": "Showroom",
     "salle_bain": "1"
-  },
-  {
-    "id": "8430193",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_est",
-    "titre": "Location Local à sidi belyout",
-    "description": "",
-    "prix": 28000,
-    "surface": 201,
-    "image": "https://www.mubawab-media.com/ad/8/430/193F/h/0a618e26a8642ecd79a1_83382935.avif",
-    "caracteristiques": [
-      "Garage",
-      "Terrasse"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8430193/location-local-%C3%A0-sidi-belyout",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial"
   },
   {
     "id": "8427795",
