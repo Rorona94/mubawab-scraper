@@ -3441,6 +3441,28 @@
     "salle_bain": "1"
   },
   {
+    "id": "8462028",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_est",
+    "titre": "Local 40 m² aménagé Gauthier",
+    "description": "",
+    "prix": 14800,
+    "surface": 40,
+    "image": null,
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Concierge",
+      "Climatisation"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8462028/local-40-m%C2%B2-am%C3%A9nag%C3%A9-gauthier",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "salle_bain": "1"
+  },
+  {
     "id": "8366996",
     "ville": "Casablanca",
     "quartier": "bourgogne_est",
@@ -3481,28 +3503,6 @@
     "restauration_mentionnee": false,
     "restauration_interdite": false,
     "type_bien": "Local commercial",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8462028",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_est",
-    "titre": "Local 40 m² aménagé Gauthier",
-    "description": "",
-    "prix": 14800,
-    "surface": 40,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Concierge",
-      "Climatisation"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8462028/local-40-m%C2%B2-am%C3%A9nag%C3%A9-gauthier",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
     "salle_bain": "1"
   },
   {
