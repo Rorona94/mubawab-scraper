@@ -64,6 +64,33 @@
     "salle_bain": "1"
   },
   {
+    "id": "7235558",
+    "ville": "Casablanca",
+    "quartier": "gauthier",
+    "titre": "Restaurant Snack en gérance belle situation",
+    "description": "",
+    "prix": 50000,
+    "surface": 201,
+    "image": null,
+    "caracteristiques": [
+      "2 salle(s) de bain",
+      "Concierge",
+      "Climatisation",
+      "Sécurité",
+      "Cuisine équipée"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/7235558/restaurant-snack-en-g%C3%A9rance-belle-situation",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": true,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "annee": "5 ans",
+    "type_sol": "Carrelage",
+    "salle_bain": "2"
+  },
+  {
     "id": "8366554",
     "ville": "Casablanca",
     "quartier": "gauthier",
@@ -391,33 +418,6 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "salle_bain": "1"
-  },
-  {
-    "id": "7235558",
-    "ville": "Casablanca",
-    "quartier": "gauthier",
-    "titre": "Restaurant Snack en gérance belle situation",
-    "description": "",
-    "prix": 50000,
-    "surface": 201,
-    "image": null,
-    "caracteristiques": [
-      "2 salle(s) de bain",
-      "Concierge",
-      "Climatisation",
-      "Sécurité",
-      "Cuisine équipée"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/7235558/restaurant-snack-en-g%C3%A9rance-belle-situation",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": true,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "annee": "5 ans",
-    "type_sol": "Carrelage",
-    "salle_bain": "2"
   },
   {
     "id": "8427795",
@@ -766,27 +766,6 @@
     "salle_bain": "2"
   },
   {
-    "id": "8336625",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "À louer – local commercial d’exception – bd zerktouni, face...",
-    "description": "Situé sur l’un des boulevards les plus emblématiques de Casablanca, en face des Twin Center et à proximité immédiate de l’hôtel Kenzi Tower, ce local commercial bénéficie d’une visibilité premium et d’un emplacement stratégique à fort passage. Un cachet architectural unique Dès l’entrée, le lieu impressionne par son atmosphère hors du commun : * Un spectaculaire lustre central suspendu sous un sky-dome * Un faux plafond travaillé avec des détai...",
-    "prix": 10000,
-    "surface": 297,
-    "image": "https://www.mubawab-media.com/ad/8/336/625F/h/photo_015_82318938.avif",
-    "caracteristiques": [
-      "2 salle(s) de bain"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8336625/%C3%A0-louer-%E2%80%93-local-commercial-d%E2%80%99exception-%E2%80%93-bd-zerktouni-face-aux-twin-center",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "2"
-  },
-  {
     "id": "8340951",
     "ville": "Casablanca",
     "quartier": "maarif",
@@ -806,6 +785,27 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "etat": "Neuf",
+    "salle_bain": "2"
+  },
+  {
+    "id": "8336625",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "À louer – local commercial d’exception – bd zerktouni, face...",
+    "description": "Situé sur l’un des boulevards les plus emblématiques de Casablanca, en face des Twin Center et à proximité immédiate de l’hôtel Kenzi Tower, ce local commercial bénéficie d’une visibilité premium et d’un emplacement stratégique à fort passage. Un cachet architectural unique Dès l’entrée, le lieu impressionne par son atmosphère hors du commun : * Un spectaculaire lustre central suspendu sous un sky-dome * Un faux plafond travaillé avec des détai...",
+    "prix": 10000,
+    "surface": 297,
+    "image": "https://www.mubawab-media.com/ad/8/336/625F/h/photo_015_82318938.avif",
+    "caracteristiques": [
+      "2 salle(s) de bain"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8336625/%C3%A0-louer-%E2%80%93-local-commercial-d%E2%80%99exception-%E2%80%93-bd-zerktouni-face-aux-twin-center",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
     "salle_bain": "2"
   },
   {
@@ -872,6 +872,34 @@
     "restauration_interdite": false,
     "type_bien": "Showroom",
     "salle_bain": "1"
+  },
+  {
+    "id": "8465718",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "Local commercial de 420 m² à louer – Ghandi, belle façade su...",
+    "description": "",
+    "prix": 65000,
+    "surface": 420,
+    "image": "https://www.mubawab-media.com/ad/8/465/718F/h/photo_0_83879423.avif",
+    "caracteristiques": [
+      "2 salle(s) de bain",
+      "Concierge",
+      "Chambre rangement",
+      "Climatisation",
+      "Sécurité",
+      "Porte blindée",
+      "Cuisine équipée"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8465718/local-commercial-de-420-m%C2%B2-%C3%A0-louer-%E2%80%93-ghandi-belle-fa%C3%A7ade-sur-grand-boulevard",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "etage": "Rez-de-chaussée",
+    "salle_bain": "2"
   },
   {
     "id": "8437479",
@@ -983,34 +1011,6 @@
     "restauration_mentionnee": false,
     "restauration_interdite": false,
     "type_bien": "Local commercial",
-    "salle_bain": "2"
-  },
-  {
-    "id": "8465718",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "Local commercial de 420 m² à louer – Ghandi, belle façade su...",
-    "description": "",
-    "prix": 65000,
-    "surface": 420,
-    "image": "https://www.mubawab-media.com/ad/8/465/718F/h/photo_0_83879423.avif",
-    "caracteristiques": [
-      "2 salle(s) de bain",
-      "Concierge",
-      "Chambre rangement",
-      "Climatisation",
-      "Sécurité",
-      "Porte blindée",
-      "Cuisine équipée"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8465718/local-commercial-de-420-m%C2%B2-%C3%A0-louer-%E2%80%93-ghandi-belle-fa%C3%A7ade-sur-grand-boulevard",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "etage": "Rez-de-chaussée",
     "salle_bain": "2"
   },
   {
@@ -1372,6 +1372,74 @@
     "salle_bain": "2"
   },
   {
+    "id": "8390090",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "Local commercial à Louer de 100.0 m² à Casablanca, Maarif",
+    "description": "",
+    "prix": 30000,
+    "surface": 100,
+    "image": "https://www.mubawab-media.com/ad/8/390/090F/h/image_741932607_83443912.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Climatisation",
+      "Chauffage central"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8390090/local-commercial-%C3%A0-louer-de-100-0-m%C2%B2-%C3%A0-casablanca-maarif",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "1"
+  },
+  {
+    "id": "8388138",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "Local commercial à Louer de 140.0 m² à Casablanca, Maarif",
+    "description": "",
+    "prix": 40000,
+    "surface": 140,
+    "image": "https://www.mubawab-media.com/ad/8/388/138F/h/image_607740903_83444463.avif",
+    "caracteristiques": [
+      "2 salle(s) de bain",
+      "Climatisation",
+      "Chauffage central",
+      "Sécurité"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8388138/local-commercial-%C3%A0-louer-de-140-0-m%C2%B2-%C3%A0-casablanca-maarif",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "2"
+  },
+  {
+    "id": "8387575",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "Local commercial à Louer de 50.0 m² à Casablanca, Maarif",
+    "description": "À louer, local commercial de 50 m² situé dans le quartier prisé du Maarif à Casablanca. Idéalement placé, ce bien offre une visibilité optimale pour votre activité. Loyer mensuel : 18 000 Dhs. Ne manquez pas cette opportunité pour développer votre entreprise dans un secteur dynamique",
+    "prix": 18000,
+    "surface": 50,
+    "image": null,
+    "caracteristiques": [
+      "1 salle(s) de bain"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8387575/local-commercial-%C3%A0-louer-de-50-0-m%C2%B2-%C3%A0-casablanca-maarif",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "1"
+  },
+  {
     "id": "8458877",
     "ville": "Casablanca",
     "quartier": "maarif",
@@ -1413,77 +1481,6 @@
     "restauration_mentionnee": false,
     "restauration_interdite": false,
     "type_bien": "Local commercial",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8342081",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "Loc Com Tous Commerces 286m2 Maarif",
-    "description": "",
-    "prix": 10000,
-    "surface": 286,
-    "image": "https://www.mubawab-media.com/ad/8/342/081F/h/IMG-20260129-WA0053_82375780.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Chambre rangement",
-      "Climatisation",
-      "Sécurité"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8342081/loc-com-tous-commerces-286m2-maarif",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "etage": "Rez de chaussée",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8420146",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "Local Com 2 rideaux Gaine 230m2 Maarif",
-    "description": "",
-    "prix": 6000,
-    "surface": 230,
-    "image": "https://www.mubawab-media.com/ad/8/420/146F/h/20260921_135530_83270710.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Climatisation"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8420146/local-com-2-rideaux-gaine-230m2-maarif",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "etage": "Rez de chaussée",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8341488",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "Magasin de 100 m à louer bien placé a maarif",
-    "description": "",
-    "prix": 18000,
-    "surface": 100,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Concierge",
-      "Chambre rangement"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8341488/magasin-de-100-m-%C3%A0-louer-bien-plac%C3%A9-a-maarif",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Magasin",
     "salle_bain": "1"
   },
   {
@@ -1536,28 +1533,6 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "salle_bain": "3"
-  },
-  {
-    "id": "8464810",
-    "ville": "Casablanca",
-    "quartier": "maarif_extension",
-    "titre": "Bd Bir Anzarane – Local commercial premium 111 m²",
-    "description": "",
-    "prix": 38000,
-    "surface": 111,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Concierge"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8464810/bd-bir-anzarane-%E2%80%93-local-commercial-premium-111-m%C2%B2",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "1"
   },
   {
     "id": "8280628",
@@ -2203,6 +2178,27 @@
     "salle_bain": "1"
   },
   {
+    "id": "8367485",
+    "ville": "Casablanca",
+    "quartier": "maarif_extension",
+    "titre": "Local commercial en location sur MAARIF EXTENSION",
+    "description": "Local commercial de 111 m2 dont 75 m2 de placnher- 36 m2 de souspente en location, situé dans un emplacement privilégié sur MAARIF EXTENSION. Ce local brut offre une visibilité d'un volume intéressant, polyvalent pour diverses activités commerciales. Loyer : 15000 MAD HTSC Reference : LCL 00890 Honoraires : 1 mois de loyer HT",
+    "prix": 15000,
+    "surface": 111,
+    "image": null,
+    "caracteristiques": [
+      "1 salle(s) de bain"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8367485/local-commercial-en-location-sur-maarif-extension",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "1"
+  },
+  {
     "id": "8449599",
     "ville": "Casablanca",
     "quartier": "cfc",
@@ -2594,19 +2590,18 @@
     "salle_bain": "1"
   },
   {
-    "id": "8459808",
+    "id": "8474169",
     "ville": "Casablanca",
     "quartier": "bourgogne_ouest",
-    "titre": "Local commercial 121 m² à louer – Bourgogne",
-    "description": "",
-    "prix": 16500,
-    "surface": 121,
-    "image": "https://www.mubawab-media.com/ad/8/459/808F/h/photo-06_83801969.avif",
+    "titre": "Local commercial à Louer de 56.0 m² à Casablanca, Bourgogne...",
+    "description": "À louer, local commercial de 56 m² situé dans le quartier dynamique de Bourgogne (Anfa) à Casablanca. Ce bien bénéficie d'un emplacement stratégique idéal pour développer votre activité. Loyer : 27 000 Dhs. Ne manquez pas cette opportunité !",
+    "prix": 27000,
+    "surface": 56,
+    "image": "https://www.mubawab-media.com/ad/8/474/169F/h/image_378778_83986086.avif",
     "caracteristiques": [
-      "1 salle(s) de bain",
-      "Garage"
+      "1 salle(s) de bain"
     ],
-    "lien": "https://www.mubawab.ma/fr/a/8459808/local-commercial-121-m%C2%B2-%C3%A0-louer-%E2%80%93-bourgogne",
+    "lien": "https://www.mubawab.ma/fr/a/8474169/local-commercial-%C3%A0-louer-de-56-0-m%C2%B2-%C3%A0-casablanca-bourgogne-anfa",
     "gaine_extraction": false,
     "extraction_interdite": false,
     "extraction_status": "inconnue",
@@ -2632,6 +2627,28 @@
       "Sécurité"
     ],
     "lien": "https://www.mubawab.ma/fr/a/8289714/local-commercial-%C3%A0-louer-bd-de-la-corniche",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "1"
+  },
+  {
+    "id": "8459808",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_ouest",
+    "titre": "Local commercial 121 m² à louer – Bourgogne",
+    "description": "",
+    "prix": 16500,
+    "surface": 121,
+    "image": "https://www.mubawab-media.com/ad/8/459/808F/h/photo-01_83801964.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Garage"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8459808/local-commercial-121-m%C2%B2-%C3%A0-louer-%E2%80%93-bourgogne",
     "gaine_extraction": false,
     "extraction_interdite": false,
     "extraction_status": "inconnue",
@@ -3212,30 +3229,6 @@
     "type_bien": "Local commercial"
   },
   {
-    "id": "7848764",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_ouest",
-    "titre": "Local commercial 720m2 à la location Avenue Tantan",
-    "description": "",
-    "prix": 180000,
-    "surface": 720,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Garage",
-      "Climatisation",
-      "Terrasse"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/7848764/local-commercial-720m2-%C3%A0-la-location-avenue-tantan",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "1"
-  },
-  {
     "id": "8353734",
     "ville": "Casablanca",
     "quartier": "bourgogne_est",
@@ -3415,6 +3408,33 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "salle_bain": "1"
+  },
+  {
+    "id": "7235558",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_est",
+    "titre": "Restaurant Snack en gérance belle situation",
+    "description": "",
+    "prix": 50000,
+    "surface": 201,
+    "image": null,
+    "caracteristiques": [
+      "2 salle(s) de bain",
+      "Concierge",
+      "Climatisation",
+      "Sécurité",
+      "Cuisine équipée"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/7235558/restaurant-snack-en-g%C3%A9rance-belle-situation",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": true,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "annee": "5 ans",
+    "type_sol": "Carrelage",
+    "salle_bain": "2"
   },
   {
     "id": "8462028",
@@ -3949,33 +3969,6 @@
       "Porte blindée"
     ],
     "lien": "https://www.mubawab.ma/fr/a/8150741/local-commercial-prime-223-m%C2%B2-boulevard-d-anfa",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "2"
-  },
-  {
-    "id": "8206070",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_est",
-    "titre": "Local commercial Prime 131 M² En Plein Gauthier",
-    "description": "",
-    "prix": 45000,
-    "surface": 131,
-    "image": "https://www.mubawab-media.com/ad/8/206/070F/h/WhatsApp%20Image%202025-08-27%20at%2021.47.44%20%283%29_80921543.avif",
-    "caracteristiques": [
-      "2 salle(s) de bain",
-      "Concierge",
-      "Chambre rangement",
-      "Climatisation",
-      "Chauffage central",
-      "Sécurité",
-      "Double vitrage"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8206070/local-commercial-prime-131-m%C2%B2-en-plein-gauthier",
     "gaine_extraction": false,
     "extraction_interdite": false,
     "extraction_status": "inconnue",
