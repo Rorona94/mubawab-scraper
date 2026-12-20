@@ -853,27 +853,6 @@
     "salle_bain": "1"
   },
   {
-    "id": "8465105",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "Local à louer p/ franchise restauration/ showroom à racine",
-    "description": "Local à louer de 306 m2 répartis au rdc 230 m2 et mezzanine 76 m2 avec hauteur de 6 m très visible Ce local a un très bon emplacement en étant collé à un hotel 5* et en face d un building de bureaux Loyer 70000 dh ttc 1 mois de loyer 2 mois de caution",
-    "prix": 70000,
-    "surface": 306,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8465105/local-%C3%A0-louer-p-franchise-restauration-showroom-%C3%A0-racine",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Showroom",
-    "salle_bain": "1"
-  },
-  {
     "id": "8465718",
     "ville": "Casablanca",
     "quartier": "maarif",
@@ -1306,6 +1285,27 @@
     "salle_bain": "1"
   },
   {
+    "id": "8465105",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "Local à louer p/ franchise restauration/ showroom à racine",
+    "description": "Local à louer de 306 m2 répartis au rdc 230 m2 et mezzanine 76 m2 avec hauteur de 6 m très visible Ce local a un très bon emplacement en étant collé à un hotel 5* et en face d un building de bureaux Loyer 70000 dh ttc 1 mois de loyer 2 mois de caution",
+    "prix": 70000,
+    "surface": 306,
+    "image": null,
+    "caracteristiques": [
+      "1 salle(s) de bain"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8465105/local-%C3%A0-louer-p-franchise-restauration-showroom-%C3%A0-racine",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Showroom",
+    "salle_bain": "1"
+  },
+  {
     "id": "8436444",
     "ville": "Casablanca",
     "quartier": "maarif",
@@ -1484,6 +1484,28 @@
     "salle_bain": "1"
   },
   {
+    "id": "8174965",
+    "ville": "Casablanca",
+    "quartier": "maarif_extension",
+    "titre": "Local en location ghandi bien placé",
+    "description": "",
+    "prix": 16500,
+    "surface": 50,
+    "image": "https://www.mubawab-media.com/ad/8/174/965F/h/photo_06_81609888.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Concierge",
+      "Sécurité"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8174965/local-en-location-ghandi-bien-plac%C3%A9",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "salle_bain": "1"
+  },
+  {
     "id": "8300377",
     "ville": "Casablanca",
     "quartier": "maarif_extension",
@@ -1519,7 +1541,7 @@
     "description": "",
     "prix": 75000,
     "surface": 684,
-    "image": "https://www.mubawab-media.com/ad/8/450/856F/h/20261111_124029_83703717.avif",
+    "image": "https://www.mubawab-media.com/ad/8/450/856F/h/20261111_123824_83703700.avif",
     "caracteristiques": [
       "3 salle(s) de bain",
       "Sécurité",
@@ -1888,28 +1910,6 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "salle_bain": "5"
-  },
-  {
-    "id": "8174965",
-    "ville": "Casablanca",
-    "quartier": "maarif_extension",
-    "titre": "Local en location ghandi bien placé",
-    "description": "",
-    "prix": 16500,
-    "surface": 50,
-    "image": "https://www.mubawab-media.com/ad/8/174/965F/h/photo_00_81609882.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Concierge",
-      "Sécurité"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8174965/local-en-location-ghandi-bien-plac%C3%A9",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "salle_bain": "1"
   },
   {
     "id": "8440973",
