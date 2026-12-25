@@ -831,6 +831,26 @@
     "salle_bain": "1"
   },
   {
+    "id": "8460230",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "Local restauration 540 m² à louer – Bd Ghandi",
+    "description": "Local à usage de restauration à louer en plein boulevard Ghandi. Superficie de 540 m² avec mezzanine. Emplacement premium sur un axe très prisé et passant, cadre haut standing. Idéal pour restaurant, café ou projet de restauration d'envergure. Prix : 120 000 DH par mois. Pour plus d'informations ou pour organiser une visite, contactez-nous",
+    "prix": 120000,
+    "surface": 540,
+    "image": null,
+    "caracteristiques": [
+      "1 salle(s) de bain"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8460230/local-restauration-540-m%C2%B2-%C3%A0-louer-%E2%80%93-bd-ghandi",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": true,
+    "restauration_interdite": false,
+    "salle_bain": "1"
+  },
+  {
     "id": "8465105",
     "ville": "Casablanca",
     "quartier": "maarif",
@@ -1142,26 +1162,6 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "etage": "Rez-de-chaussée",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8460230",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "Local restauration 540 m² à louer – Bd Ghandi",
-    "description": "Local à usage de restauration à louer en plein boulevard Ghandi. Superficie de 540 m² avec mezzanine. Emplacement premium sur un axe très prisé et passant, cadre haut standing. Idéal pour restaurant, café ou projet de restauration d'envergure. Prix : 120 000 DH par mois. Pour plus d'informations ou pour organiser une visite, contactez-nous",
-    "prix": 120000,
-    "surface": 540,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8460230/local-restauration-540-m%C2%B2-%C3%A0-louer-%E2%80%93-bd-ghandi",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": true,
-    "restauration_interdite": false,
     "salle_bain": "1"
   },
   {
@@ -2564,36 +2564,14 @@
     "salle_bain": "1"
   },
   {
-    "id": "8459808",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_ouest",
-    "titre": "Local commercial 121 m² à louer – Bourgogne",
-    "description": "",
-    "prix": 16500,
-    "surface": 121,
-    "image": "https://www.mubawab-media.com/ad/8/459/808F/h/photo-06_83801969.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Garage"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8459808/local-commercial-121-m%C2%B2-%C3%A0-louer-%E2%80%93-bourgogne",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "1"
-  },
-  {
     "id": "7843464",
     "ville": "Casablanca",
     "quartier": "bourgogne_ouest",
     "titre": "EXCELLENTE SITUATION. Local commercial aménagé et bien situé...",
     "description": "",
-    "prix": 33000,
+    "prix": 34000,
     "surface": 120,
-    "image": "https://www.mubawab-media.com/ad/7/843/464F/h/photo_0_80035631.avif",
+    "image": "https://www.mubawab-media.com/ad/7/843/464F/h/photo_9_80035640.avif",
     "caracteristiques": [
       "1 salle(s) de bain",
       "Concierge",
@@ -2605,6 +2583,28 @@
       "Porte blindée"
     ],
     "lien": "https://www.mubawab.ma/fr/a/7843464/excellente-situation-local-commercial-am%C3%A9nag%C3%A9-et-bien-situ%C3%A9-en-location-bourgogne-ouest-120-m%C2%B2",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "1"
+  },
+  {
+    "id": "8459808",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_ouest",
+    "titre": "Local commercial 121 m² à louer – Bourgogne",
+    "description": "",
+    "prix": 16500,
+    "surface": 121,
+    "image": "https://www.mubawab-media.com/ad/8/459/808F/h/photo-01_83801964.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Garage"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8459808/local-commercial-121-m%C2%B2-%C3%A0-louer-%E2%80%93-bourgogne",
     "gaine_extraction": false,
     "extraction_interdite": false,
     "extraction_status": "inconnue",
@@ -3374,6 +3374,28 @@
     "salle_bain": "1"
   },
   {
+    "id": "8462028",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_est",
+    "titre": "Local 40 m² aménagé Gauthier",
+    "description": "",
+    "prix": 14800,
+    "surface": 40,
+    "image": null,
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Concierge",
+      "Climatisation"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8462028/local-40-m%C2%B2-am%C3%A9nag%C3%A9-gauthier",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "salle_bain": "1"
+  },
+  {
     "id": "8366996",
     "ville": "Casablanca",
     "quartier": "bourgogne_est",
@@ -3414,28 +3436,6 @@
     "restauration_mentionnee": false,
     "restauration_interdite": false,
     "type_bien": "Local commercial",
-    "salle_bain": "1"
-  },
-  {
-    "id": "8462028",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_est",
-    "titre": "Local 40 m² aménagé Gauthier",
-    "description": "",
-    "prix": 14800,
-    "surface": 40,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Concierge",
-      "Climatisation"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8462028/local-40-m%C2%B2-am%C3%A9nag%C3%A9-gauthier",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
     "salle_bain": "1"
   },
   {
