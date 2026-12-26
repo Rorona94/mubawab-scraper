@@ -894,6 +894,28 @@
     "salle_bain": "1"
   },
   {
+    "id": "8477851",
+    "ville": "Casablanca",
+    "quartier": "maarif",
+    "titre": "Local brut de 42 m² près du Stade Mohammed V",
+    "description": "Nous vous proposons un local commercial en état brut dans le secteur du Stade Mohammed V à Casablanca. Le local : - 26 m² au rez-de-chaussée - Mezzanine de 16 m² - Surface totale de 42 m² Loyer : 18 000 DHS",
+    "prix": 18000,
+    "surface": 42,
+    "image": null,
+    "caracteristiques": [
+      "1 salle(s) de bain"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8477851/local-brut-de-42-m%C2%B2-pr%C3%A8s-du-stade-mohammed-v",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "etage": "Rez-de-chaussée",
+    "salle_bain": "1"
+  },
+  {
     "id": "8437479",
     "ville": "Casablanca",
     "quartier": "maarif",
@@ -1458,27 +1480,6 @@
     "restauration_interdite": false,
     "type_bien": "Showroom",
     "salle_bain": "2"
-  },
-  {
-    "id": "8441224",
-    "ville": "Casablanca",
-    "quartier": "maarif",
-    "titre": "Local Commercial 15m2 Maarif",
-    "description": "A louer local commercial de 15m2, très bien situé au Maarif --Rideau électrique installé, peinture faite et carrelage posé. Contrat de Bail 2 mois de caution Loyer: 12000 DH/mois TTC",
-    "prix": 12000,
-    "surface": 15,
-    "image": null,
-    "caracteristiques": [
-      "1 salle(s) de bain"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8441224/local-commercial-15m2-maarif",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "1"
   },
   {
     "id": "8300377",
@@ -3193,6 +3194,28 @@
     "salle_bain": "1"
   },
   {
+    "id": "8464005",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_est",
+    "titre": "Local commercial 265 m² + mezzanine, Bourgogne est",
+    "description": "Bourgogne est, local commercial à usage professionnel offre une surface totale de 265 m², répartie sur un rez-de-chaussée de 180 m² et une mezzanine de 85 m². Idéal pour activité commerciale, showroom, atelier... (PAS de restauration). Passage important. Caractéristiques : • RDC de 180 m² • Mezzanine de 85 m² • Hauteur sous plafond exceptionnelle de 6,5 m • 2 grands rideaux métalliques (façade) • Livré en état brut, à aménager selon votre...",
+    "prix": 30000,
+    "surface": 265,
+    "image": "https://www.mubawab-media.com/ad/8/464/005F/h/WhatsApp_Image_2026-12-02_at_22.28.33__2__resultat_83858671.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8464005/local-commercial-265-m%C2%B2-mezzanine-bourgogne-est",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": true,
+    "type_bien": "Local commercial",
+    "etage": "Rez-de-chaussée",
+    "salle_bain": "1"
+  },
+  {
     "id": "8353734",
     "ville": "Casablanca",
     "quartier": "bourgogne_est",
@@ -3221,7 +3244,7 @@
     "description": "",
     "prix": 44000,
     "surface": 450,
-    "image": "https://www.mubawab-media.com/ad/8/446/822F/h/030bc8b3-45f2-4ce4-86c7-b9d675cbd83a_83655909.avif",
+    "image": null,
     "caracteristiques": [
       "1 salle(s) de bain",
       "Garage",
@@ -3235,28 +3258,6 @@
     "extraction_status": "inconnue",
     "restauration_mentionnee": false,
     "restauration_interdite": false,
-    "salle_bain": "1"
-  },
-  {
-    "id": "8464005",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_est",
-    "titre": "Local commercial 265 m² + mezzanine, Bourgogne est",
-    "description": "Bourgogne est, local commercial à usage professionnel offre une surface totale de 265 m², répartie sur un rez-de-chaussée de 180 m² et une mezzanine de 85 m². Idéal pour activité commerciale, showroom, atelier... (PAS de restauration). Passage important. Caractéristiques : • RDC de 180 m² • Mezzanine de 85 m² • Hauteur sous plafond exceptionnelle de 6,5 m • 2 grands rideaux métalliques (façade) • Livré en état brut, à aménager selon votre...",
-    "prix": 30000,
-    "surface": 265,
-    "image": "https://www.mubawab-media.com/ad/8/464/005F/h/WhatsApp_Image_2026-12-02_at_22.28.33__3__resultat_83858665.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8464005/local-commercial-265-m%C2%B2-mezzanine-bourgogne-est",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": true,
-    "type_bien": "Local commercial",
-    "etage": "Rez-de-chaussée",
     "salle_bain": "1"
   },
   {
