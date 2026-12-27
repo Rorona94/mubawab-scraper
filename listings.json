@@ -1508,6 +1508,29 @@
     "salle_bain": "1"
   },
   {
+    "id": "8478611",
+    "ville": "Casablanca",
+    "quartier": "maarif_extension",
+    "titre": "Local à louer – 111 m² à Maârif Extension",
+    "description": "À louer à Maârif Extension, Casablanca, local commercial de 111 m² en rez-de-chaussée sur le boulevard Bir Anzarane. Sa grande façade sur le boulevard, équipée de deux rideaux métalliques, lui offre une bonne visibilité. Le local est en bon état, dispose d’un sanitaire et est disponible immédiatement. Loyer mensuel de 40 000 DH TTC, bail commercial Société, donc 20% de TVA récupérable.",
+    "prix": 40000,
+    "surface": 111,
+    "image": "https://www.mubawab-media.com/ad/8/478/611F/h/CI5000664-04_84065856.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8478611/local-%C3%A0-louer-%E2%80%93-111-m%C2%B2-%C3%A0-ma%C3%A2rif-extension",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "etat": "Bon état",
+    "etage": "Rez-de-chaussée",
+    "salle_bain": "1"
+  },
+  {
     "id": "8280628",
     "ville": "Casablanca",
     "quartier": "maarif_extension",
@@ -1515,7 +1538,7 @@
     "description": "",
     "prix": 20000,
     "surface": 60,
-    "image": "https://www.mubawab-media.com/ad/8/280/628F/h/Image19_81725603.avif",
+    "image": null,
     "caracteristiques": [
       "1 salle(s) de bain",
       "Garage",
@@ -2171,27 +2194,6 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "salle_bain": "1"
-  },
-  {
-    "id": "8133598",
-    "ville": "Casablanca",
-    "quartier": "maarif_extension",
-    "titre": "Beau local commercial en location à Maârif Extension. Superf...",
-    "description": "Salon de coiffure en état vide à la location Proche du stade mohamed5 Contrat 3/6/9 bail commercial Superficie 22m2 au sol15m2 mezzanine 2 sdb Pour plus d’informations :",
-    "prix": 10000,
-    "surface": 22,
-    "image": "https://www.mubawab-media.com/ad/8/133/598F/h/photo_00_80184468.avif",
-    "caracteristiques": [
-      "2 salle(s) de bain"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8133598/beau-local-commercial-en-location-%C3%A0-ma%C3%A2rif-extension-superficie-22-m%C2%B2",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "2"
   },
   {
     "id": "8288904",
@@ -3283,29 +3285,6 @@
     "salle_bain": "1"
   },
   {
-    "id": "8126292",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_est",
-    "titre": "Local com Salon de Beauté café snack ou autre 120 m² Bd Anfa",
-    "description": "",
-    "prix": 30000,
-    "surface": 120,
-    "image": "https://www.mubawab-media.com/ad/8/126/292F/h/20240906_190754_80110448.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Climatisation",
-      "Sécurité"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8126292/local-com-salon-de-beaut%C3%A9-caf%C3%A9-snack-ou-autre-120-m%C2%B2-bd-anfa",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": true,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "1"
-  },
-  {
     "id": "8441677",
     "ville": "Casablanca",
     "quartier": "bourgogne_est",
@@ -3933,6 +3912,33 @@
       "Porte blindée"
     ],
     "lien": "https://www.mubawab.ma/fr/a/8150741/local-commercial-prime-223-m%C2%B2-boulevard-d-anfa",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "2"
+  },
+  {
+    "id": "8206070",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_est",
+    "titre": "Local commercial Prime 131 M² En Plein Gauthier",
+    "description": "",
+    "prix": 45000,
+    "surface": 131,
+    "image": "https://www.mubawab-media.com/ad/8/206/070F/h/WhatsApp%20Image%202025-08-27%20at%2021.47.44%20%283%29_80921543.avif",
+    "caracteristiques": [
+      "2 salle(s) de bain",
+      "Concierge",
+      "Chambre rangement",
+      "Climatisation",
+      "Chauffage central",
+      "Sécurité",
+      "Double vitrage"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8206070/local-commercial-prime-131-m%C2%B2-en-plein-gauthier",
     "gaine_extraction": false,
     "extraction_interdite": false,
     "extraction_status": "inconnue",
