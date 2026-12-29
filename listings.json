@@ -2585,6 +2585,35 @@
     "salle_bain": "1"
   },
   {
+    "id": "8250807",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_ouest",
+    "titre": "Local commercial Corniche Bourgogne Casablanca",
+    "description": "",
+    "prix": 25000,
+    "surface": 50,
+    "image": "https://www.mubawab-media.com/ad/8/250/807F/h/IMG_7963_81393685.avif",
+    "caracteristiques": [
+      "1 salle(s) de bain",
+      "Garage",
+      "Ascenseur",
+      "Concierge",
+      "Chambre rangement",
+      "Climatisation",
+      "Sécurité",
+      "Double vitrage",
+      "Porte blindée"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/8250807/local-commercial-corniche-bourgogne-casablanca",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false,
+    "type_bien": "Local commercial",
+    "salle_bain": "1"
+  },
+  {
     "id": "8478004",
     "ville": "Casablanca",
     "quartier": "bourgogne_ouest",
@@ -2797,35 +2826,6 @@
     "restauration_interdite": false,
     "type_bien": "Local commercial",
     "salle_bain": "2"
-  },
-  {
-    "id": "8250807",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_ouest",
-    "titre": "Local commercial Corniche Bourgogne Casablanca",
-    "description": "",
-    "prix": 25000,
-    "surface": 50,
-    "image": "https://www.mubawab-media.com/ad/8/250/807F/h/IMG_7963_81393685.avif",
-    "caracteristiques": [
-      "1 salle(s) de bain",
-      "Garage",
-      "Ascenseur",
-      "Concierge",
-      "Chambre rangement",
-      "Climatisation",
-      "Sécurité",
-      "Double vitrage",
-      "Porte blindée"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/8250807/local-commercial-corniche-bourgogne-casablanca",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false,
-    "type_bien": "Local commercial",
-    "salle_bain": "1"
   },
   {
     "id": "8415659",
