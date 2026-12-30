@@ -3037,6 +3037,26 @@
     "salle_bain": "1"
   },
   {
+    "id": "7860688",
+    "ville": "Casablanca",
+    "quartier": "bourgogne_est",
+    "titre": "Location Local à sidi belyout",
+    "description": "",
+    "prix": 100000,
+    "surface": 555,
+    "image": "https://www.mubawab-media.com/ad/7/860/688F/h/4c48050c68eb9aceb4f4_83961654.avif",
+    "caracteristiques": [
+      "Garage",
+      "Jardin"
+    ],
+    "lien": "https://www.mubawab.ma/fr/a/7860688/location-local-%C3%A0-sidi-belyout",
+    "gaine_extraction": false,
+    "extraction_interdite": false,
+    "extraction_status": "inconnue",
+    "restauration_mentionnee": false,
+    "restauration_interdite": false
+  },
+  {
     "id": "8440646",
     "ville": "Casablanca",
     "quartier": "bourgogne_est",
@@ -3202,26 +3222,6 @@
     "restauration_mentionnee": false,
     "restauration_interdite": false,
     "type_bien": "Local commercial"
-  },
-  {
-    "id": "7860688",
-    "ville": "Casablanca",
-    "quartier": "bourgogne_est",
-    "titre": "Location Local à sidi belyout",
-    "description": "",
-    "prix": 100000,
-    "surface": 555,
-    "image": "https://www.mubawab-media.com/ad/7/860/688F/h/4c48050c68eb9aceb4f4_83961654.avif",
-    "caracteristiques": [
-      "Garage",
-      "Jardin"
-    ],
-    "lien": "https://www.mubawab.ma/fr/a/7860688/location-local-%C3%A0-sidi-belyout",
-    "gaine_extraction": false,
-    "extraction_interdite": false,
-    "extraction_status": "inconnue",
-    "restauration_mentionnee": false,
-    "restauration_interdite": false
   },
   {
     "id": "8460392",
